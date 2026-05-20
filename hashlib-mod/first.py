@@ -1,0 +1,10 @@
+import hashlib
+a=input("enter your word: ")
+fb=a.encode()
+ah=hashlib.md5(fb)
+ab=hashlib.sha256(fb)
+print(ah.hexdigest())
+print(ab.hexdigest())
+f=open("pasve.txt","a")
+f.write(ah.hexdigest())
+f.write(ab.hexdigest())

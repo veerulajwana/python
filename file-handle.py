@@ -1,0 +1,9 @@
+p=open("test.txt","w")
+p.write("Hello")
+p.close
+p=open("test.txt","a")
+p.write("\nHi")
+p.close
+p=open('test.txt','r')
+print(p.read())
+p.close

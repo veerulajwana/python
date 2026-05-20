@@ -1,0 +1,8 @@
+r = input('enter file name you want to open: ')
+p = input('your contant: ')
+s = open(r,'w')
+s.write(p)
+s.close()
+s = open(r,'r')
+print(s.read())
+s.close()

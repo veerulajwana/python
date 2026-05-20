@@ -1,0 +1,18 @@
+a=input("File name:")
+c=input("Do you want to append:")
+if c=='y':
+    f=open(a,'a')
+    ct=input("Enter the content: ")
+    f.write(ct)
+    f.close()
+    f=open(a,'r')
+    print(f.read())
+    f.close()
+else:
+    f=open(a,'w')
+    ct=input("Enter content:")
+    f.write(ct)
+    f.close()
+    f=open(a,'r')
+    print(f.read())
+    f.close()
